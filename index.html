@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filter & Fold — Specialty Coffee, Hyderabad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Filter &amp; Fold</a>
+      <nav>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-content">
+        <p class="kicker">Hand-poured &middot; Jubilee Hills, Hyderabad</p>
+        <h1>Coffee brewed one cup<br>at a time, no shortcuts.</h1>
+        <p class="hero-text">A small filter-coffee bar for people who want their pour-over made properly and their evening a little slower.</p>
+        <a href="#visit" class="btn">Find us</a>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <div class="container">
+        <h2>On the counter today</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <h3>V60 Pour-Over</h3>
+            <p>Single-origin, brewed fresh per cup.</p>
+            <span class="price">₹220</span>
+          </div>
+          <div class="menu-item">
+            <h3>Cold Brew</h3>
+            <p>Steeped 16 hours, served over ice.</p>
+            <span class="price">₹190</span>
+          </div>
+          <div class="menu-item">
+            <h3>Filter Kaapi</h3>
+            <p>South Indian classic, decoction &amp; milk.</p>
+            <span class="price">₹80</span>
+          </div>
+          <div class="menu-item">
+            <h3>Batch Drip</h3>
+            <p>Our house blend, brewed every hour.</p>
+            <span class="price">₹140</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div>
+          <h2>Why we're slow on purpose</h2>
+          <p>We only brew to order. It means a short wait, and a cup that tastes like someone actually paid attention to it. Beans are roasted locally every ten days, so what you drink today was still green last week.</p>
+        </div>
+        <div class="stat-block">
+          <div class="stat"><strong>10</strong><span>days, bean to cup</span></div>
+          <div class="stat"><strong>4</strong><span>brew methods</span></div>
+          <div class="stat"><strong>1</strong><span>cup at a time</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-info">
+          <h2>Visit or say hello</h2>
+          <p>Open Tuesday–Sunday, 8am–7pm. Closed Mondays.</p>
+          <address>Road No. 12, Jubilee Hills, Hyderabad</address>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required minlength="2">
+            <span class="error" data-for="name"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <span class="error" data-for="email"></span>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required minlength="10"></textarea>
+            <span class="error" data-for="message"></span>
+          </div>
+          <button type="submit" class="btn btn-block">Send message</button>
+          <p class="form-success" id="formSuccess" role="status">Thanks — we'll get back to you soon.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Filter &amp; Fold. A student practice project — not a real café.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
